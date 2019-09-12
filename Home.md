@@ -1,8 +1,9 @@
 Welcome to the Twistter-Twitter-with-a-Twist wiki!
 
-First, you would want to clone the repository locally. Head over to where the repository is located. 
+First, you would want to clone the repository locally. Once you are within the repository, run `npm install`.
+Then run `heroku open` and you'll be redirected to the right page! 
 
-Then head into the client directory  `cd client` and install all the dependencies by running
-`npm install` 
 
-Then run `npm start` in order to launch the app! 
+
+
+
