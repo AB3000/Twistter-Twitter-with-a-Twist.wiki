@@ -1,7 +1,11 @@
 Welcome to the Twistter-Twitter-with-a-Twist wiki!
 
-In order to run the project, first do 
+First, you would want to clone the repository locally. Head over to where the repository is located. Then 
 
-> npm install to install all the dependencies.
+Then head into the client directory  (> cd client) and install all the dependencies by running > npm install 
+
+Then do 
 
 > npm start
+
+in order to launch the app! 
